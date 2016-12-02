@@ -6,6 +6,6 @@ Verkefnalýsing: Við ætum að gera síðu sem gefur góða lýsingu á áhuga 
 
 Notkun afurðar:
 
-Greinagerð: Við reyndum að hafa síðuna í fimm hlutum og erum að vinna að stílsetja hana eftir okkar áhugamálum.
+Greinagerð: Við staðfestum að hafa síðuna í fimm hlutum og erum að vinna að stílsetja hana eftir okkar áhugamálum.
 
-Verkaskipting og hvernig tókst til
+Verkaskipting og hvernig tókst til: Verkefnið var mjög frjálst þannig séð , eins og það er sagt við skiptum því í tvennt þannig Viðar er t.d. að positiona og setja myndir og fl. og Sigurður sér um að skrifa og stílsetja og fl. en það mikilvægasta er að við spyrjum hvort annað hvort þetta er það sem við viljum og ef það er sammálað er það push-að.
